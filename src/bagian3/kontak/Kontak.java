@@ -1,8 +1,8 @@
 package bagian3.kontak;
 public class Kontak {
 // Atribut: data yang dimiliki setiap kontak
-private String nama;
-private String nomor;
+private final String nama;
+private final String nomor;
 // Constructor: dipanggil saat objek dibuat
 public Kontak(String nama, String nomor) {
 this.nama = nama;
